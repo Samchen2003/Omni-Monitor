@@ -122,9 +122,6 @@ Settings (environment variables):
 To resume a search that stopped, run the same command with `--retry-incomplete` appended (e.g. `bash scripts/run_subspace_monitors.sh qwen2.5-omni-3B wildguardmix --retry-incomplete`). Finished candidates are skipped and an unfinished one is redone. A search folder accepts only runs with the same settings, so use a new output folder when you change any setting.
 
 
-```bash
-DEVICE=cuda:0 bash scripts/run_subspace_single_seed.sh qwen2.5-omni-3B
-```
 
 ## <a id="raw-feature-baseline"></a>📊 2. Raw-feature baseline
 
