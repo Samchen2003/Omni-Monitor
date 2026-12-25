@@ -1,0 +1,6 @@
+# Tested with Python 3.12, numpy 2.5.4, scipy 1.18.1, scikit-learn 1.9.1, torch 2.5.1 (CUDA 12.1).
+# Install the torch build that matches your CUDA version (see pytorch.org).
+numpy
+scipy
+scikit-learn
+torch
